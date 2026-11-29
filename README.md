@@ -95,13 +95,13 @@ Tests use a mocked HTTP layer and never call the network.
 
 - API docs: https://en-decrypt.com/docs/
 - OpenAPI: `GET https://en-decrypt-s.com/v1/openapi.json`
-- Other languages: [Node](https://github.com/en-decrypt/en-decrypt-node),
-  [Python](https://github.com/en-decrypt/en-decrypt-python),
-  [Java](https://github.com/en-decrypt/en-decrypt-java),
-  [Go](https://github.com/en-decrypt/en-decrypt-go),
-  [.NET](https://github.com/en-decrypt/en-decrypt-dotnet),
-  [PHP](https://github.com/en-decrypt/en-decrypt-php),
-  [Ruby](https://github.com/en-decrypt/en-decrypt-ruby)
+- Other languages: [Node](https://github.com/En-Decrypt-Com/en-decrypt-node),
+  [Python](https://github.com/En-Decrypt-Com/en-decrypt-python),
+  [Java](https://github.com/En-Decrypt-Com/en-decrypt-java),
+  [Go](https://github.com/En-Decrypt-Com/en-decrypt-go),
+  [.NET](https://github.com/En-Decrypt-Com/en-decrypt-dotnet),
+  [PHP](https://github.com/En-Decrypt-Com/en-decrypt-php),
+  [Ruby](https://github.com/En-Decrypt-Com/en-decrypt-ruby)
 - Security: see [SECURITY.md](SECURITY.md)
 
 Licensed under the MIT License. Use of the en-decrypt API is governed by the en-decrypt Terms of Service at https://en-decrypt.com/terms/.

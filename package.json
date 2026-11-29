@@ -26,7 +26,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/en-decrypt/en-decrypt-node.git"
+    "url": "git+https://github.com/En-Decrypt-Com/en-decrypt-node.git"
   },
   "keywords": [
     "en-decrypt",
@@ -39,6 +39,6 @@
   },
   "homepage": "https://en-decrypt.com/docs/",
   "bugs": {
-    "url": "https://github.com/en-decrypt/en-decrypt-node/issues"
+    "url": "https://github.com/En-Decrypt-Com/en-decrypt-node/issues"
   }
 }
