@@ -1,0 +1,12 @@
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+# Local env files (never commit API keys)
+.env
+.env.*
+node_modules/
+dist/
+*.tgz
+coverage/
