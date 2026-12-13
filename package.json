@@ -1,7 +1,7 @@
 {
   "name": "@en-decrypt/sdk",
-  "version": "0.1.2",
-  "description": "Thin TypeScript/JavaScript client for the en-decrypt named-key crypto API",
+  "version": "0.2.0",
+  "description": "Official Node.js/TypeScript SDK for en-decrypt — field-level encryption API to encrypt PII at rest.",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -31,7 +31,10 @@
   "keywords": [
     "en-decrypt",
     "encryption",
-    "api-client"
+    "api-client",
+    "field-level-encryption",
+    "pii",
+    "encryption-api"
   ],
   "devDependencies": {
     "@types/node": "^22.10.0",

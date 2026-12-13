@@ -12,12 +12,12 @@ function mockFetch(status, body) {
   return { impl, calls };
 }
 
-test("encrypt sends bearer auth and JSON to the default staging base", async () => {
+test("encrypt sends bearer auth and JSON to the default production base", async () => {
   const { impl, calls } = mockFetch(200, '{"1":"envelope.x"}');
   const client = new EnDecrypt({ apiKey: "ek_test_abc", fetch: impl });
   const out = await client.encrypt({ "1": "hello" });
   assert.deepEqual(out, { "1": "envelope.x" });
-  assert.equal(calls[0].url, "https://en-decrypt-s.com/v1/encrypt");
+  assert.equal(calls[0].url, "https://en-decrypt.com/v1/encrypt");
   assert.equal(calls[0].init.method, "POST");
   assert.equal(calls[0].init.headers.Authorization, "Bearer ek_test_abc");
   assert.equal(calls[0].init.headers["Content-Type"], "application/json");

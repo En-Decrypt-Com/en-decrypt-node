@@ -1,12 +1,12 @@
-export type BaseUrl = "https://en-decrypt-s.com/v1" | (string & {});
+export type BaseUrl = "https://en-decrypt.com/v1" | (string & {});
 
 export interface EnDecryptOptions {
   /** Named API key: ek_live_… / ek_demo_… / ek_test_… */
   apiKey: string;
   /**
    * API base including the /v1 prefix.
-   * Staging default: https://en-decrypt-s.com/v1
-   * Production host TBD — pass explicitly when known.
+   * Default: https://en-decrypt.com/v1 (production, same host as the website).
+   * Pass explicitly to target another environment.
    * Do not use api.en-decrypt.com / api.en-decrypt-s.com (308 stopgap drops Authorization).
    */
   baseUrl?: BaseUrl;
@@ -43,7 +43,7 @@ export class EnDecrypt {
       throw new Error("apiKey is required");
     }
     this.apiKey = options.apiKey;
-    this.baseUrl = (options.baseUrl ?? "https://en-decrypt-s.com/v1").replace(/\/$/, "");
+    this.baseUrl = (options.baseUrl ?? "https://en-decrypt.com/v1").replace(/\/$/, "");
     this.fetchImpl = options.fetch ?? fetch;
   }
 
